@@ -9,7 +9,7 @@ Here's how you can be proactive, so you can succeed in this coure.
 
 * Partially completed assignments are a warning sign. Compare your solution to the published solution. Try to identify the differences. Speak with the instructor or a tutor if the differences are not clear.
 
-* Skipped or missed assignments are also a warning sign. In some cases, circumstances beyond your control may force you to miss an assignment. This is understandable. The course is designed in a way that allows you to recover from a few missed assessments. If you miss more than 3 assignments, recovery may not be possible.
+* Skipped or missed assignments are also a warning sign. In some cases, circumstances beyond your control may force you to miss an assignment. This is understandable. The course is designed in a way that allows you to recover from one or two missed assignments. Recovery from more than two missed assignments may be very difficult, and recovery from more than three may be impossible. Missing more than two assignments will have a very detrimental impact on your final grade.
 
 * Come to class and take notes. Form or join a study group comprising fellow students. (Attendance is required).
 
